@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Checkout — Parafusadeira Somague 48V</title>
+
+  <!-- Tipografia -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Link externo de CSS (ou cole o CSS do próximo bloco aqui) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="theme-light">
+
+  <!-- Cabeçalho fixo -->
+  <header class="header">
+    <div class="header-inner">
+      <img src="https://i.postimg.cc/PJpF3d4J/tiktok-shop-logo-png-seeklogo-438255-Editado.png" alt="Somague"
+        class="logo" />
+      <div class="header-right">
+        <span class="badge flash">Oferta 🔥</span>
+        <button class="icon-btn cart" aria-label="Carrinho (decorativo)">
+          <!-- ícone simples -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <path d="M6 6h14l-1.5 9h-11L6 6z" stroke="#fff" stroke-width="1.2" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <circle cx="10" cy="20" r="1" fill="#fff" />
+            <circle cx="18" cy="20" r="1" fill="#fff" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal (produto) -->
+  <main class="container">
+    <section class="product-card">
+      <div class="product-media">
+        <div class="main-image-container">
+          <img id="main-product-image"
+            src="https://i.postimg.cc/R0zHYn6s/22843be02232481b837fbc1b40181a22-tplv-aphluv4xwc-resize-webp-800-800.webp"
+            alt="Parafusadeira Somague 48V" class="product-image">
+          <div class="badge-sell">Mais Vendido da Semana</div>
+        </div>
+
+        <div class="thumbnail-gallery">
+          <img
+            src="https://i.postimg.cc/R0zHYn6s/22843be02232481b837fbc1b40181a22-tplv-aphluv4xwc-resize-webp-800-800.webp"
+            alt="Imagem 1" class="thumbnail active">
+          <img
+            src="https://i.postimg.cc/43T90h72/28c4604390b1496c9e314eda29529c63-tplv-aphluv4xwc-resize-webp-800-800.webp"
+            alt="Imagem 2" class="thumbnail">
+          <img
+            src="https://i.postimg.cc/1zZqdNnB/acdab748ac4f4de492ddf23803e79cf1-tplv-aphluv4xwc-resize-webp-800-800.webp"
+            alt="Imagem 3" class="thumbnail">
+          <img src="https://i.postimg.cc/Gp1yfs8z/cn-11134207-820l4-me9q1c9ts35t1c-resize-w450-nl.webp" alt="Imagem 4"
+            class="thumbnail">
+          <img src="https://i.postimg.cc/JhWkFBD5/cn-11134207-820l4-me9q3su5juv83b-resize-w450-nl.webp" alt="Imagem 5"
+            class="thumbnail">
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h1 class="product-title">Parafusadeira Furadeira 48V Somague — 2 Baterias + Gancho</h1>
+        <div class="ratings">
+          <div class="stars">
+            <span class="star">⭐</span>
+            <strong>4.9</strong>
+            <span class="muted">/5</span>
+            <span class="muted"> ( +2.300 avaliações )</span>
+          </div>
+          <div class="stock" id="stock-info">Restam apenas <strong id="stock-count">12</strong> unidades com frete
+            grátis!</div>
+        </div>
+
+        <ul class="highlights">
+          <li>⚡ Potente motor de 48V</li>
+          <li>🔋 2 baterias recarregáveis inclusas</li>
+          <li>🪝 Gancho prático para cinto</li>
+          <li>💪 Ideal para uso doméstico e profissional</li>
+        </ul>
+
+        <div class="pricing">
+          <div class="old-price">R$ 199,90</div>
+          <div class="current-price">R$ <strong>9,90</strong></div>
+          <div class="promo-timer">
+            Promoção termina em <span id="promo-timer">12:21</span>
+          </div>
+        </div>
+
+        <!-- Seletor de quantidade -->
+        <div class="quantity-selector">
+          <button type="button" id="qtyMinus" class="qty-btn">−</button>
+          <input type="number" id="productQty" value="1" min="1" max="12" readonly>
+          <button type="button" id="qtyPlus" class="qty-btn">+</button>
+        </div>
+
+
+        <p class="cta-note">Pagamento rápido. Estoque limitado. Frete grátis via PAC.</p>
+      </div>
+    </section>
+
+    <!-- ======== Seção de Avaliações ======== -->
+    <section class="reviews">
+      <div class="reviews-header">
+        <h2 class="reviews-title">Avaliações dos Clientes</h2>
+        <div class="reviews-summary">
+          <div class="stars-group">
+            ⭐⭐⭐⭐⭐
+          </div>
+          <div class="rating-score">
+            <strong>4.9</strong> / 5 <span class="muted">( +2.300 avaliações )</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Avaliação 1 -->
+      <div class="review">
+        <div class="review-header">
+          <img src="https://i.postimg.cc/6QpTGVDT/40a11c2f1e4fcbecdce234f8fe159381-tplv-tiktokx-cropcenter-100-100.jpg"
+            alt="Usuário" class="review-avatar">
+          <div class="review-user">
+            <strong>A**e V**a C**o</strong>
+            <span class="verified">✔️ Compra verificada</span>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">Muito boa mesmo, chegou tudo bem certinho, chegou antes do prazo. Supero índico.</p>
+        <div class="review-gallery">
+          <img
+            src="https://i.postimg.cc/dtf5fn9P/2f9d2271df3542bc9fdf561a1ee5be2c-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/xTZ6Zg3w/e3e2ba33e0d94c9cb56b5988a8513394-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img src="https://i.postimg.cc/qMF1FQGr/o-MDaf-C5oos-BEn-GY3B4FEg-XDs-Kmxx-Ejv-QIaf-JQ7-tplv-noop.jpg" alt="">
+        </div>
+      </div>
+
+      <!-- Avaliação 2 -->
+      <div class="review">
+        <div class="review-header">
+          <img src="https://i.postimg.cc/HLkj70fp/4415ef82e4e5fd56d4f95937ddcb7346-tplv-tiktokx-cropcenter-100-100.jpg"
+            alt="Usuário" class="review-avatar">
+          <div class="review-user">
+            <strong>J**n S**1</strong>
+            <span class="verified">✔️ Compra verificada</span>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">Chegou tudo certinho já testei realmente e muito boa mesmo parafusadeira muito
+          obrigado... TikTok Muito boa mesmo..</p>
+        <div class="review-gallery">
+          <img
+            src="https://i.postimg.cc/tJwFBvGd/08ffff9fa32545238e6182ae0aa4d2b6-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/vTk502wr/43a17d00111b48c9bc1cf76f5de00561-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img src="https://i.postimg.cc/Xqm9s16L/o-YTTBcf-DQEpnxvo-Kagn-Dype-Ik-Bnx-LEJ9FAmp-Ig-tplv-noop.jpg" alt="">
+        </div>
+      </div>
+
+      <!-- Avaliação 3 -->
+      <div class="review">
+        <div class="review-header">
+          <img src="https://i.postimg.cc/zfG3Rw9v/7335209366402662405-tplv-tiktokx-cropcenter-100-100.jpg" alt="Usuário"
+            class="review-avatar">
+          <div class="review-user">
+            <strong>E**u</strong>
+            <span class="verified">✔️ Compra verificada</span>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">Vale a pena ótima com martelete fura parede bem tranquilo</p>
+        <div class="review-gallery">
+          <img
+            src="https://i.postimg.cc/FKpcMHQF/0dbcc880b43d473eb9d386d26f8b8d02-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/hGcTZ7Nz/82018af5d5d6450ba44b00d2665362d1-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/MGqV3jgf/8cbc2071289942cbbb2510d80717f38e-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/pdC8wLt2/edeaaa43d20c43af94e3ad895cdc9916-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+        </div>
+      </div>
+
+      <!-- Avaliação 4 -->
+      <div class="review">
+        <div class="review-header">
+          <img src="https://i.postimg.cc/yN8WShwk/download-16.png" alt="Usuário" class="review-avatar">
+          <div class="review-user">
+            <strong>E**y C**a</strong>
+            <span class="verified">✔️ Compra verificada</span>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p class="review-text">Amei atendeu todas minhas necessidades vc tira e coloca parafuso sem esforço, funciona
+          muito bem vem com 2 baterias a maleta é perfeita</p>
+        <div class="review-gallery">
+          <img
+            src="https://i.postimg.cc/BZkD9zRD/25e1ff6748244f9180babc04ef467bc9-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/NGSTqnZH/7975cd39418b4836a2c7bfef6c900a38-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/Y05m6419/939e2fc44206496fbc8815a3f1196c22-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+          <img
+            src="https://i.postimg.cc/nVg7bWNm/ae4bdf99892245248964d72093b122c7-tplv-aphluv4xwc-resize-jpeg-350-350.jpg"
+            alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== Descrição do Produto ======== -->
+    <section class="product-description">
+      <h2 class="desc-title">Descrição do Produto</h2>
+      <p class="desc-text">
+        Hoje apresentamos para você a <strong>Parafusadeira Furadeira</strong>, no moderno design amarelo e preto,
+        com corpo emborrachado para mais conforto e segurança durante o uso.
+        Com rotação de até <strong>1450 RPM</strong>, é perfeita para montar, furar, parafusar
+        e utilizar na função martelete para trabalhos mais pesados — seja em casa, no trabalho ou no hobby.
+      </p>
+
+      <h3 class="desc-subtitle">Itens inclusos:</h3>
+      <ul class="included-items">
+        <li>1 Parafusadeira/Furadeira 2 em 1</li>
+        <li>2 Baterias recarregáveis</li>
+        <li>9 Chaves de boca</li>
+        <li>5 Brocas</li>
+        <li>5 Chaves (fenda, Philips e estrela)</li>
+        <li>1 Carregador bivolt</li>
+        <li>1 Extensor de 24,5 cm</li>
+        <li>1 Acessório de cinto</li>
+        <li>1 Maleta de transporte</li>
+        <li>1 Manual do usuário</li>
+      </ul>
+    </section>
+
+
+
+  </main>
+
+  <!-- Botão fixo inferior -->
+  <div class="bottom-fixed">
+    <div class="bottom-inner">
+      <div class="bottom-price">
+        <div class="small muted">Agora</div>
+        <div class="big-price">R$ <strong>9,90</strong></div>
+      </div>
+      <button id="buyBtn" class="btn primary large">Comprar Agora</button>
+    </div>
+  </div>
+
+  <!-- Checkout overlay (inicia oculto). Este é o modal que "sobe" e cobre toda a tela -->
+  <div id="checkoutOverlay" class="overlay hidden" aria-hidden="true">
+    <div class="checkout-sheet" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="checkout-header">
+        <h2 id="checkoutTitle">Finalizar compra</h2>
+        <button id="closeCheckout" class="icon-btn close" aria-label="Fechar checkout">&times;</button>
+      </div>
+
+      <!-- Barra de progresso / etapas -->
+      <div class="steps">
+        <div class="step active" data-step="1"><span>1</span><small>Dados</small></div>
+        <div class="step" data-step="2"><span>2</span><small>Frete</small></div>
+        <div class="step" data-step="3"><span>3</span><small>Pagamento</small></div>
+      </div>
+
+      <!-- Conteúdo das etapas -->
+      <div class="checkout-body">
+        <!-- Etapa 1 - Dados -->
+        <form id="form-step-1" class="form-step active" autocomplete="on" novalidate>
+          <div class="form-group">
+            <label for="fullName">Nome completo</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Nome completo" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group half">
+              <label for="phone">Telefone</label>
+              <input id="phone" name="phone" type="tel" placeholder="(99) 99999-9999" inputmode="tel" required />
+            </div>
+            <div class="form-group half">
+              <label for="cpf">CPF</label>
+              <input id="cpf" name="cpf" type="text" placeholder="000.000.000-00" inputmode="numeric" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" placeholder="seu@email.com" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group half">
+              <label for="cep">CEP</label>
+              <input id="cep" name="cep" type="text" placeholder="00000-000" inputmode="numeric" required />
+            </div>
+            <div class="form-group half">
+              <label for="number">Número</label>
+              <input id="number" name="number" type="text" placeholder="Nº" required />
+            </div>
+          </div>
+
+          <!-- Novo campo de complemento -->
+          <div class="form-group">
+            <label for="complement">Complemento <span
+                style="font-weight: normal; color: #777;">(opcional)</span></label>
+            <input id="complement" name="complement" type="text" placeholder="Apartamento, bloco, referência, etc." />
+          </div>
+
+          <div class="form-group">
+            <label for="street">Rua</label>
+            <input id="street" name="street" type="text" placeholder="Rua exemplo" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group third">
+              <label for="neighborhood">Bairro</label>
+              <input id="neighborhood" name="neighborhood" type="text" required />
+            </div>
+            <div class="form-group third">
+              <label for="city">Cidade</label>
+              <input id="city" name="city" type="text" required />
+            </div>
+            <div class="form-group third">
+              <label for="state">UF</label>
+              <input id="state" name="state" type="text" maxlength="2" required />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="toStep2" class="btn primary disabled" disabled>Prosseguir</button>
+          </div>
+        </form>
+
+
+        <!-- Etapa 2 - Frete -->
+        <div id="form-step-2" class="form-step">
+          <div class="shipping-options">
+            <label class="radio-card">
+              <input type="radio" name="shipping" value="pac" checked />
+              <div class="radio-body">
+                <div class="title">🚚 PAC Grátis</div>
+                <div class="subtitle">3 dias úteis • Frete grátis</div>
+                <div class="eta">Chega entre <strong id="eta-pac">20</strong> e <strong id="eta-pac2">22</strong> de
+                  outubro</div>
+              </div>
+            </label>
+
+            <label class="radio-card">
+              <input type="radio" name="shipping" value="sedex" />
+              <div class="radio-body">
+                <div class="title">⚡ Sedex</div>
+                <div class="subtitle">1 dias úteis • R$ 21,60</div>
+                <div class="eta">Chega entre <strong id="eta-sedex">18</strong> e <strong id="eta-sedex2">19</strong> de
+                  outubro</div>
+              </div>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="backToStep1" class="btn ghost">Voltar</button>
+            <button type="button" id="toStep3" class="btn primary">Prosseguir</button>
+          </div>
+        </div>
+
+
+
+        <!-- Etapa 3 - Pagamento -->
+        <div id="form-step-3" class="form-step">
+          <!-- Resumo do pedido -->
+          <div class="order-summary">
+            <div>
+              <strong>Total do pedido:</strong>
+            </div>
+            <div>
+              R$ <span id="orderTotalDisplay">9,90</span>
+            </div>
+          </div>
+
+          <div class="payment-tabs">
+            <button class="tab active" data-method="card">💳 Cartão de Crédito</button>
+            <button class="tab" data-method="pix">💸 PIX</button>
+          </div>
+
+          <!-- Cartão -->
+          <div id="payment-card" class="payment-method">
+            <div class="form-group">
+              <label for="cardNumber">Número do cartão</label>
+              <input id="cardNumber" name="cardNumber" type="text" placeholder="0000 0000 0000 0000" inputmode="numeric"
+                maxlength="19" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="cardName">Nome impresso</label>
+                <input id="cardName" name="cardName" type="text" />
+              </div>
+              <div class="form-group half">
+                <label for="cardExpiry">Validade (MM/AA)</label>
+                <input id="cardExpiry" name="cardExpiry" type="text" placeholder="MM/AA" maxlength="5" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="cardCVV">CVV</label>
+                <input id="cardCVV" name="cardCVV" type="text" maxlength="4" inputmode="numeric" />
+              </div>
+              <div class="form-group half">
+                <label>&nbsp;</label>
+                <div class="small muted">Parcelas de até 3x sem juros (simulado)</div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="backToStep2" class="btn ghost">Voltar</button>
+              <button type="button" id="payCardBtn" class="btn primary">Pagar Agora</button>
+            </div>
+          </div>
+
+          <!-- PIX -->
+          <div id="payment-pix" class="payment-method hidden">
+            <div class="pix-status" id="pixStatus">
+              <div class="loader" id="pixLoader" aria-hidden="true"></div>
+              <div class="muted">Gerando seu QR Code Pix...</div>
+            </div>
+
+            <div id="pixContent" class="hidden">
+              <div class="pix-qr">
+                <!-- QR Code gerado via JS (placeholder SVG) -->
+                <div id="pixQRCode" class="qr-placeholder" aria-hidden="true"></div>
+              </div>
+
+              <div class="pix-copy">
+                <textarea id="pixCode" readonly>000201...EXEMPLO_PIX_CODIGO...6304</textarea>
+                <div class="row">
+                  <button id="copyPix" class="btn primary small">Copiar Código</button>
+                  <div class="muted small" id="pixExpires">QR Code expira em 15:00</div>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="backToStep2FromPix" class="btn ghost">Voltar</button>
+                <button type="button" id="confirmPixBtn" class="btn primary">Já paguei / Verificar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- checkout-body -->
+    </div>
+  </div>
+
+  <!-- Tela final -->
+  <div id="finalScreen" class="final-screen hidden" aria-hidden="true">
+    <div class="final-card">
+      <div class="final-icon">✅</div>
+      <h3>Pedido confirmado com sucesso!</h3>
+      <p>Você receberá os detalhes por e-mail. Obrigado pela compra.</p>
+      <button id="backHome" class="btn primary">Voltar para Início</button>
+    </div>
+  </div>
+
+  <!-- ======== Rodapé ======== -->
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="https://i.postimg.cc/PJpF3d4J/tiktok-shop-logo-png-seeklogo-438255-Editado.png" alt="Logo da loja">
+    </div>
+
+    <div class="footer-links">
+      <section>
+        <h3>Comece a comprar</h3>
+        <ul>
+          <li><a href="#">Ofertas do dia</a></li>
+          <li><a href="#">Novidades</a></li>
+          <li><a href="#">Mais vendidos</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Ganhe dinheiro conosco</h3>
+        <ul>
+          <li><a href="#">Torne-se um afiliado</a></li>
+          <li><a href="#">Parcerias</a></li>
+          <li><a href="#">Venda conosco</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Informações da empresa</h3>
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Contato</a></li>
+          <li><a href="#">Trabalhe conosco</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Suporte ao cliente</h3>
+        <ul>
+          <li><a href="#">Central de ajuda</a></li>
+          <li><a href="#">Acompanhar pedido</a></li>
+          <li><a href="#">Devoluções</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Políticas e aspectos legais</h3>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Política de reembolso</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="footer-badges">
+      <div class="badge">
+        🚚 <span>Frete grátis para todo o Brasil</span>
+      </div>
+      <div class="badge">
+        🎁 <span>Ofertas exclusivas para novos clientes</span>
+      </div>
+    </div>
+
+
+
+    <p class="footer-copy">© 2025 TikTok - Todos os direitos reservados.</p>
+  </footer>
+
+
+
+
+  <!-- Link para JS (cole o JS do bloco 3 aqui se preferir) -->
+  <script src="app.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+
+</html>
